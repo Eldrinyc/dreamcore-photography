@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="zh-CN">
-<head>
+<html lang="zh-CN" data-published="true" style="--accent: #deff61; --grain-opacity: 0.12;"><head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="摄影师、摄像师、人像与航拍创作者个人简历作品集。">
   <meta name="theme-color" content="#151511">
-  <title>摄影简历与作品集</title>
+  <meta name="copyright" content="© 2026 逸尘。未经书面授权，禁止转载、搬运、下载商用、二次剪辑或用于其他商业用途。">
+  <title>逸尘 — 摄影简历与作品集</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23151511'/%3E%3Ccircle cx='50' cy='43' r='22' fill='none' stroke='%23deff61' stroke-width='5'/%3E%3Cpath d='M28 74h44' stroke='%23deff61' stroke-width='5'/%3E%3C/svg%3E">
   <style>
     :root {
@@ -1355,6 +1355,27 @@
       border-top: 1px solid rgba(239, 237, 228, .28);
     }
 
+    .usage-notice {
+      display: grid;
+      grid-template-columns: 150px minmax(0, 1fr);
+      gap: 24px;
+      align-items: baseline;
+      margin-top: clamp(70px, 9vw, 120px);
+      padding: 18px 0;
+      border-top: 1px solid rgba(239, 237, 228, .28);
+      color: rgba(239, 237, 228, .72);
+      font-size: 10px;
+      line-height: 1.8;
+    }
+
+    .usage-notice span {
+      color: var(--paper);
+      font-family: var(--mono);
+      font-size: 8px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
     .socials {
       display: flex;
       gap: 20px;
@@ -2202,6 +2223,11 @@
         display: block;
       }
 
+      .usage-notice {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
       .colophon {
         padding-right: 0;
         margin-top: 26px;
@@ -2547,13 +2573,13 @@
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
-  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true" style="transform: scaleX(0);"></div>
 
   <header class="site-header">
     <a class="brand" href="#top" aria-label="返回首页">
       <span class="brand-symbol" aria-hidden="true"></span>
       <span>
-        <span class="brand-name" data-key="identity.name" data-placeholder="你的姓名"></span>
+        <span class="brand-name" data-key="identity.name" data-placeholder="你的姓名">逸尘</span>
         <span class="brand-sub">Photography / Film / Aerial</span>
       </span>
     </a>
@@ -2565,11 +2591,9 @@
       <a href="#contact">合作</a>
     </nav>
     <div class="header-actions">
-      <button class="header-edit" id="headerEdit" type="button" aria-label="打开编辑工作台">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
-      </button>
+      
       <button class="menu-button" id="menuButton" type="button" aria-label="打开菜单" aria-expanded="false">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
       </button>
     </div>
   </header>
@@ -2587,7 +2611,7 @@
       <img class="hero-image" data-image-key="hero.image" data-default-src="assets/work-01.png" src="assets/work-01.png" alt="超现实摄影主视觉占位图">
       <div class="hero-image-edit">
         <button class="mini-button" type="button" data-upload-image="hero.image">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"></path></svg>
           更换主视觉
         </button>
         <button class="mini-button" type="button" data-clear-image="hero.image">恢复示例</button>
@@ -2596,14 +2620,14 @@
       <div class="hero-inner">
         <div class="hero-topline">
           <span class="hero-index">Portfolio / 2026</span>
-          <span class="hero-location" data-key="identity.location" data-placeholder="所在城市"></span>
+          <span class="hero-location" data-key="identity.location" data-placeholder="所在城市">成都</span>
         </div>
 
         <div class="hero-grid">
           <div>
             <h1 class="hero-title" id="heroTitle">
-              <span data-key="identity.name" data-placeholder="你的姓名"></span>
-              <span class="latin" data-key="identity.nameEn" data-placeholder="English Name / Studio Name"></span>
+              <span data-key="identity.name" data-placeholder="你的姓名">逸尘</span>
+              <span class="latin" data-key="identity.nameEn" data-placeholder="English Name / Studio Name">Eldrin</span>
             </h1>
             <p class="hero-slogan" data-key="identity.slogan">把现实推进一寸，进入梦境。</p>
           </div>
@@ -2616,15 +2640,15 @@
               <span>Automotive</span>
               <span>Aerial</span>
             </div>
-            <p data-key="identity.role">摄影师 / 摄像师 / 人像 / 航拍创作者</p>
+            <p data-key="identity.role">摄影师 / 摄像师 / 航拍创作者</p>
             <div class="hero-actions">
               <a class="button button-primary" href="#works">
                 查看作品
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
               </a>
               <button class="button print-page" type="button">
                 简历 PDF
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></svg>
               </button>
             </div>
           </aside>
@@ -2632,11 +2656,11 @@
 
         <div class="hero-bottom">
           <div class="hero-stat">
-            <strong data-key="stats.years" data-placeholder="填写"></strong>
+            <strong data-key="stats.years" data-placeholder="填写">2</strong>
             <span>从业年限 / Years</span>
           </div>
           <div class="hero-stat">
-            <strong data-key="stats.projects" data-placeholder="填写"></strong>
+            <strong data-key="stats.projects" data-placeholder="填写">10+</strong>
             <span>商业项目 / Projects</span>
           </div>
           <div class="hero-stat">
@@ -2661,9 +2685,9 @@
           <p data-key="identity.intro">本人为系统化专业培训出身的全职摄影摄像创作者，具备成熟的商业视觉审美与全流程影像制作能力，精通前期策划、实景拍摄、灯光布控、航拍运镜、后期精修剪辑全链路工作，拥有全套个人专业拍摄设备，可独立完成各类商业影像项目，无需团队配套即可高效出片。</p>
           <p data-key="identity.approach">擅长结合地面精拍与高空航拍组合运镜，实现远景全景造势、中景叙事铺垫、近景细节刻画的多层次镜头搭配。成片适配企业商用、品牌宣传、展会投放与新媒体传播。</p>
           <div class="about-facts">
-            <div class="about-fact"><span>Location / 地点</span><span data-key="identity.location" data-placeholder="填写城市"></span></div>
-            <div class="about-fact"><span>Language / 语言</span><span data-key="identity.language" data-placeholder="填写语言"></span></div>
-            <div class="about-fact"><span>Email / 邮箱</span><span data-key="identity.email" data-placeholder="填写邮箱"></span></div>
+            <div class="about-fact"><span>Location / 地点</span><span data-key="identity.location" data-placeholder="填写城市">成都</span></div>
+            <div class="about-fact"><span>Language / 语言</span><span data-key="identity.language" data-placeholder="填写语言">汉语</span></div>
+            <div class="about-fact"><span>Email / 邮箱</span><span data-key="identity.email" data-placeholder="填写邮箱">yjb173557244268@163.com</span></div>
             <div class="about-fact"><span>Status / 状态</span><span data-key="identity.status">接受商业影像合作</span></div>
           </div>
           <div class="tag-cloud" aria-label="专业能力">
@@ -2681,7 +2705,7 @@
       </div>
 
       <div class="statement-band reveal">
-        <p data-key="identity.statement">镜头不只是看见，<br>而是决定观众相信什么。</p>
+        <p data-key="identity.statement">镜头不只是看见，而是决定观众相信什么。</p>
         <small>Commercial image making<br>Shot with intent, edited with restraint.</small>
       </div>
     </section>
@@ -2690,7 +2714,7 @@
       <div class="section-head">
         <p class="section-label reveal">02 <span>/ Selected Works</span></p>
         <h2 class="section-title reveal" id="worksTitle">SELECTED<br>FRAMES</h2>
-        <p class="section-copy reveal">这里留给你放入真正的代表作。点击工作台后可替换图片、标题、类型、年份与项目说明。</p>
+        <p class="section-copy reveal">精选商业影像、航拍与超现实人像作品，完整呈现从视觉概念到最终成片的工作流程。</p>
       </div>
 
       <div class="filter-bar reveal" role="group" aria-label="作品筛选">
@@ -2702,29 +2726,29 @@
       </div>
 
       <div class="work-grid">
-        <article class="work-card reveal" data-work-index="0" data-category="surreal">
+        <article class="work-card reveal" data-work-index="0" data-category="commercial">
           <div class="work-media">
             <img data-image-key="work.0.image" data-default-src="assets/work-01.png" src="assets/work-01.png" alt="作品 01 占位图">
             <span class="work-number">01</span>
             <span class="work-open" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg>
             </span>
             <div class="image-edit-layer">
               <button class="mini-button" type="button" data-upload-image="work.0.image">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"></path></svg>
                 上传作品
               </button>
               <button class="mini-button" type="button" data-clear-image="work.0.image">恢复示例</button>
             </div>
           </div>
-          <h3 class="work-title" data-key="work.0.title" data-placeholder="作品标题"></h3>
+          <h3 class="work-title" data-key="work.0.title" data-placeholder="作品标题">视频作品</h3>
           <div class="work-caption">
-            <p class="work-desc" data-key="work.0.desc" data-placeholder="项目说明：品牌、拍摄内容、个人职责与成果"></p>
+            <p class="work-desc" data-key="work.0.desc" data-placeholder="项目说明：品牌、拍摄内容、个人职责与成果">部分展示内容</p>
             <div class="work-meta">
               <span data-key="work.0.category" data-placeholder="作品类型"></span>
               <span data-key="work.0.year" data-placeholder="年份"></span>
-              <a class="work-cloud-link" id="cloudWork0" data-cloud-link="0" target="_blank" rel="noreferrer" hidden>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.7-9h1.8a4.5 4.5 0 1 1 0 9Z"/></svg>
+              <a class="work-cloud-link" id="cloudWork0" data-cloud-link="0" target="_blank" rel="noreferrer" href="https://pan.baidu.com/s/1vKNnY6qS5_W2njS5-VEtKw?pwd=v77u" data-cloud-code="v77u">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.7-9h1.8a4.5 4.5 0 1 1 0 9Z"></path></svg>
                 百度网盘
               </a>
             </div>
@@ -2736,24 +2760,24 @@
             <img data-image-key="work.1.image" data-default-src="assets/work-02.png" src="assets/work-02.png" alt="作品 02 占位图">
             <span class="work-number">02</span>
             <span class="work-open" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg>
             </span>
             <div class="image-edit-layer">
               <button class="mini-button" type="button" data-upload-image="work.1.image">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"></path></svg>
                 上传作品
               </button>
               <button class="mini-button" type="button" data-clear-image="work.1.image">恢复示例</button>
             </div>
           </div>
-          <h3 class="work-title" data-key="work.1.title" data-placeholder="作品标题"></h3>
+          <h3 class="work-title" data-key="work.1.title" data-placeholder="作品标题">商业产品</h3>
           <div class="work-caption">
-            <p class="work-desc" data-key="work.1.desc" data-placeholder="项目说明：品牌、拍摄内容、个人职责与成果"></p>
+            <p class="work-desc" data-key="work.1.desc" data-placeholder="项目说明：品牌、拍摄内容、个人职责与成果">均为自行补光拍摄部分为直出效果图</p>
             <div class="work-meta">
-              <span data-key="work.1.category" data-placeholder="作品类型"></span>
+              <span data-key="work.1.category" data-placeholder="作品类型">品牌</span>
               <span data-key="work.1.year" data-placeholder="年份"></span>
-              <a class="work-cloud-link" id="cloudWork1" data-cloud-link="1" target="_blank" rel="noreferrer" hidden>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.7-9h1.8a4.5 4.5 0 1 1 0 9Z"/></svg>
+              <a class="work-cloud-link" id="cloudWork1" data-cloud-link="1" target="_blank" rel="noreferrer" href="https://pan.baidu.com/s/1dq0tTMCUK8GLKz6wVB0B-w?pwd=puv1" data-cloud-code="puv1">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.7-9h1.8a4.5 4.5 0 1 1 0 9Z"></path></svg>
                 百度网盘
               </a>
             </div>
@@ -2765,24 +2789,24 @@
             <img data-image-key="work.2.image" data-default-src="assets/work-03.png" src="assets/work-03.png" alt="作品 03 占位图">
             <span class="work-number">03</span>
             <span class="work-open" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg>
             </span>
             <div class="image-edit-layer">
               <button class="mini-button" type="button" data-upload-image="work.2.image">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"></path></svg>
                 上传作品
               </button>
               <button class="mini-button" type="button" data-clear-image="work.2.image">恢复示例</button>
             </div>
           </div>
-          <h3 class="work-title" data-key="work.2.title" data-placeholder="作品标题"></h3>
+          <h3 class="work-title" data-key="work.2.title" data-placeholder="作品标题">无人机</h3>
           <div class="work-caption">
-            <p class="work-desc" data-key="work.2.desc" data-placeholder="项目说明：品牌、拍摄内容、个人职责与成果"></p>
+            <p class="work-desc" data-key="work.2.desc" data-placeholder="项目说明：品牌、拍摄内容、个人职责与成果">所有素材均自行携带个人无人机拍摄AIR3s</p>
             <div class="work-meta">
-              <span data-key="work.2.category" data-placeholder="作品类型"></span>
+              <span data-key="work.2.category" data-placeholder="作品类型">航拍</span>
               <span data-key="work.2.year" data-placeholder="年份"></span>
-              <a class="work-cloud-link" id="cloudWork2" data-cloud-link="2" target="_blank" rel="noreferrer" hidden>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.7-9h1.8a4.5 4.5 0 1 1 0 9Z"/></svg>
+              <a class="work-cloud-link" id="cloudWork2" data-cloud-link="2" target="_blank" rel="noreferrer" href="https://pan.baidu.com/s/1uBIWLT5m6YkpcZVvvUKphA?pwd=snt7" data-cloud-code="snt7">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.7-9h1.8a4.5 4.5 0 1 1 0 9Z"></path></svg>
                 百度网盘
               </a>
             </div>
@@ -2794,24 +2818,24 @@
             <img data-image-key="work.3.image" data-default-src="assets/work-04.png" src="assets/work-04.png" alt="人像作品 04 占位图">
             <span class="work-number">04</span>
             <span class="work-open" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg>
             </span>
             <div class="image-edit-layer">
               <button class="mini-button" type="button" data-upload-image="work.3.image">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"></path></svg>
                 上传作品
               </button>
               <button class="mini-button" type="button" data-clear-image="work.3.image">恢复示例</button>
             </div>
           </div>
-          <h3 class="work-title" data-key="work.3.title" data-placeholder="人像作品标题"></h3>
+          <h3 class="work-title" data-key="work.3.title" data-placeholder="人像作品标题">人像拍摄作品</h3>
           <div class="work-caption">
-            <p class="work-desc" data-key="work.3.desc" data-placeholder="项目说明：人物设定、拍摄概念、造型与成片用途"></p>
+            <p class="work-desc" data-key="work.3.desc" data-placeholder="项目说明：人物设定、拍摄概念、造型与成片用途">作品均为自行寻找参考方案制定拍摄后期制作</p>
             <div class="work-meta">
-              <span data-key="work.3.category" data-placeholder="人像 / 超现实"></span>
+              <span data-key="work.3.category" data-placeholder="人像 / 超现实">人像</span>
               <span data-key="work.3.year" data-placeholder="年份"></span>
-              <a class="work-cloud-link" id="cloudWork3" data-cloud-link="3" target="_blank" rel="noreferrer" hidden>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.7-9h1.8a4.5 4.5 0 1 1 0 9Z"/></svg>
+              <a class="work-cloud-link" id="cloudWork3" data-cloud-link="3" target="_blank" rel="noreferrer" href="https://pan.baidu.com/s/1y4qsvrSub9FPOje8IEDABg?pwd=ubb2" data-cloud-code="ubb2">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.7-9h1.8a4.5 4.5 0 1 1 0 9Z"></path></svg>
                 百度网盘
               </a>
             </div>
@@ -2889,12 +2913,12 @@
       <div class="section-head">
         <p class="section-label reveal">04 <span>/ Experience</span></p>
         <h2 class="section-title reveal" id="experienceTitle">FIELD<br>NOTES</h2>
-        <p class="section-copy reveal">实际公司与项目名称尚未填写，可点击对应空位补充，或在工作台统一修改。</p>
+        <p class="section-copy reveal">实际项目名称与合作信息可按需要补充，当前版本重点展示专业能力与项目经验。</p>
       </div>
 
       <div class="experience-layout">
         <div class="experience-intro reveal">
-          <h3 class="section-title">ON SET<br>& BEYOND</h3>
+          <h3 class="section-title">ON SET<br>&amp; BEYOND</h3>
           <p>适应室内棚拍、人像造型、户外实景、工业复杂环境与高空航拍，适应出差、外拍与厂区拍摄场景。</p>
         </div>
         <div class="experience-list">
@@ -2953,7 +2977,7 @@
 
         <div class="contact-details">
           <div class="reveal">
-            <a class="contact-email" data-key="identity.email" data-placeholder="填写你的邮箱" data-link-prefix="mailto:"></a>
+            <a class="contact-email" data-key="identity.email" data-placeholder="填写你的邮箱" data-link-prefix="mailto:" href="mailto:yjb173557244268@163.com">yjb173557244268@163.com</a>
           </div>
           <div class="contact-side reveal">
             <p><span data-key="identity.phone" data-placeholder="填写电话"></span><br><span data-key="identity.wechat" data-placeholder="填写微信"></span></p>
@@ -2964,13 +2988,18 @@
           </div>
         </div>
 
+        <div class="usage-notice reveal">
+          <span>Copyright / 版权声明</span>
+          <div>本站照片、视频与视觉内容未经书面授权，禁止转载、搬运、下载商用、二次剪辑或以任何形式用于商业用途。</div>
+        </div>
+
         <div class="contact-bottom">
           <div class="socials">
             <a data-key="identity.xiaohongshu" data-placeholder="小红书主页" data-link-prefix="https://"></a>
             <a data-key="identity.website" data-placeholder="个人网站" data-link-prefix="https://"></a>
             <a data-key="identity.instagram" data-placeholder="Instagram" data-link-prefix="https://"></a>
           </div>
-          <div class="colophon">Photography · Film · Aerial<br>Dreamcore portfolio / 2026</div>
+          <div class="colophon">© 2026 逸尘 · All rights reserved.<br>Photography / Film / Aerial</div>
         </div>
       </div>
     </section>
@@ -2978,7 +3007,7 @@
 
   <dialog class="lightbox" id="lightbox">
     <button class="lightbox-close" id="lightboxClose" type="button" aria-label="关闭作品预览">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
     </button>
     <div class="lightbox-layout">
       <div class="lightbox-image-wrap"><img id="lightboxImage" alt="作品预览"></div>
@@ -2989,133 +3018,22 @@
         </div>
         <div>
           <p id="lightboxDesc"></p>
-          <a class="lightbox-cloud-link" id="lightboxCloud" target="_blank" rel="noreferrer" hidden>
+          <a class="lightbox-cloud-link" id="lightboxCloud" target="_blank" rel="noreferrer" hidden="">
             百度网盘查看素材
-            <span id="lightboxCloudCode" hidden></span>
+            <span id="lightboxCloudCode" hidden=""></span>
           </a>
         </div>
       </div>
     </div>
   </dialog>
 
-  <button class="editor-launcher" id="editorLauncher" type="button" aria-controls="editorPanel" aria-expanded="false">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
-    工作台
-  </button>
+  
 
-  <div class="editor-backdrop" id="editorBackdrop"></div>
-  <aside class="editor-panel" id="editorPanel" aria-hidden="true">
-    <header class="editor-head">
-      <div class="editor-brand">
-        <span class="editor-status-dot"></span>
-        <div>
-          <strong>Portfolio Studio</strong>
-          <small>内容编辑 / 作品替换 / 发布</small>
-        </div>
-      </div>
-      <button class="editor-close" id="editorClose" type="button" aria-label="关闭工作台">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
-      </button>
-    </header>
+  
+  
 
-    <div class="editor-tabs" role="tablist" aria-label="工作台分区">
-      <button class="editor-tab is-active" type="button" data-tab="profile">资料</button>
-      <button class="editor-tab" type="button" data-tab="works">作品</button>
-      <button class="editor-tab" type="button" data-tab="style">风格</button>
-      <button class="editor-tab" type="button" data-tab="publish">发布</button>
-    </div>
-
-    <div class="editor-body">
-      <section class="editor-view is-active" data-view="profile">
-        <div class="editor-section">
-          <h3>个人资料</h3>
-          <div class="field-grid">
-            <div class="field"><label for="fieldName">姓名</label><input id="fieldName" data-bind="identity.name" type="text"></div>
-            <div class="field"><label for="fieldNameEn">英文名 / 品牌名</label><input id="fieldNameEn" data-bind="identity.nameEn" type="text"></div>
-            <div class="field"><label for="fieldRole">身份</label><input id="fieldRole" data-bind="identity.role" type="text"></div>
-            <div class="field"><label for="fieldLocation">所在地</label><input id="fieldLocation" data-bind="identity.location" type="text"></div>
-            <div class="field is-wide"><label for="fieldSlogan">个人短句</label><input id="fieldSlogan" data-bind="identity.slogan" type="text"></div>
-            <div class="field is-wide"><label for="fieldIntro">个人简介</label><textarea id="fieldIntro" data-bind="identity.intro"></textarea></div>
-            <div class="field is-wide"><label for="fieldApproach">工作方式</label><textarea id="fieldApproach" data-bind="identity.approach"></textarea></div>
-            <div class="field"><label for="fieldYears">从业年限</label><input id="fieldYears" data-bind="stats.years" type="text" placeholder="例如 6 年"></div>
-            <div class="field"><label for="fieldProjects">商业项目</label><input id="fieldProjects" data-bind="stats.projects" type="text" placeholder="例如 40+"></div>
-            <div class="field"><label for="fieldStatus">合作状态</label><input id="fieldStatus" data-bind="identity.status" type="text"></div>
-            <div class="field"><label for="fieldLanguage">语言</label><input id="fieldLanguage" data-bind="identity.language" type="text"></div>
-          </div>
-        </div>
-        <div class="editor-section">
-          <h3>联系方式</h3>
-          <div class="field-grid">
-            <div class="field is-wide"><label for="fieldEmail">邮箱</label><input id="fieldEmail" data-bind="identity.email" type="email" autocomplete="email"></div>
-            <div class="field"><label for="fieldPhone">电话</label><input id="fieldPhone" data-bind="identity.phone" type="tel" autocomplete="tel"></div>
-            <div class="field"><label for="fieldWechat">微信</label><input id="fieldWechat" data-bind="identity.wechat" type="text"></div>
-            <div class="field is-wide"><label for="fieldXiaohongshu">小红书链接</label><input id="fieldXiaohongshu" data-bind="identity.xiaohongshu" type="url"></div>
-            <div class="field is-wide"><label for="fieldWebsite">个人网站</label><input id="fieldWebsite" data-bind="identity.website" type="url"></div>
-            <div class="field is-wide"><label for="fieldInstagram">Instagram 链接</label><input id="fieldInstagram" data-bind="identity.instagram" type="url"></div>
-          </div>
-        </div>
-        <div class="editor-section">
-          <h3>首屏主视觉</h3>
-          <div class="work-editor-actions">
-            <button class="editor-small-button upload-button" type="button" data-upload-image="hero.image">上传图片</button>
-            <button class="editor-small-button clear-button" type="button" data-clear-image="hero.image">恢复示例</button>
-          </div>
-        </div>
-      </section>
-
-      <section class="editor-view" data-view="works">
-        <div class="editor-section">
-          <h3>作品内容</h3>
-          <div id="workEditors"></div>
-        </div>
-      </section>
-
-      <section class="editor-view" data-view="style">
-        <div class="editor-section">
-          <h3>强调色</h3>
-          <div class="theme-grid">
-            <button class="swatch is-active" type="button" style="--swatch:#deff61" data-accent="#deff61" aria-label="荧光黄绿"></button>
-            <button class="swatch" type="button" style="--swatch:#ff6b50" data-accent="#ff6b50" aria-label="信号橙"></button>
-            <button class="swatch" type="button" style="--swatch:#8fd3df" data-accent="#8fd3df" aria-label="雾蓝色"></button>
-            <button class="swatch" type="button" style="--swatch:#f0d9c2" data-accent="#f0d9c2" aria-label="奶油色"></button>
-          </div>
-        </div>
-        <div class="editor-section">
-          <h3>颗粒强度</h3>
-          <div class="range-row">
-            <input id="grainRange" type="range" min="0" max="30" step="1" value="12" aria-label="颗粒强度">
-            <p class="editor-note">WebP / JPEG 图片会自动压缩后保存在当前浏览器中。</p>
-          </div>
-        </div>
-        <div class="editor-section">
-          <h3>恢复设置</h3>
-          <button class="editor-small-button" id="resetAll" type="button">清除全部编辑并恢复示例</button>
-        </div>
-      </section>
-
-      <section class="editor-view" data-view="publish">
-        <div class="editor-section">
-          <h3>导出发布版</h3>
-          <p class="editor-note">导出后会移除工作台，并把已经上传的作品图嵌入 HTML。再上传到 GitHub Pages、Cloudflare Pages 或 Netlify 即可公开访问。</p>
-        </div>
-        <div class="editor-section">
-          <h3>本地文件</h3>
-          <div class="work-editor-actions">
-            <button class="editor-small-button" id="exportHtml" type="button">下载发布版 HTML</button>
-            <button class="editor-small-button print-page" type="button">打印 / 保存 PDF</button>
-          </div>
-        </div>
-      </section>
-    </div>
-
-    <footer class="editor-foot">
-      <span class="save-state" id="saveState">已自动保存</span>
-      <button class="button" id="footerExport" type="button">导出发布版</button>
-    </footer>
-  </aside>
-
-  <input id="imageInput" type="file" accept="image/jpeg,image/png,image/webp" hidden>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  
+  
 
   <script>
     (() => {
@@ -3924,5 +3842,6 @@
       if (!isPublished) initEditor();
     })();
   </script>
-</body>
-</html>
+
+
+</body></html>
