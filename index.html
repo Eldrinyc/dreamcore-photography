@@ -3119,6 +3119,76 @@
 
   <script>
     (() => {
+      const seedKey = "dreamfolio-restore-20261213";
+      const storageKey = "dreamfolio-studio-v1";
+      const seed = {
+        "texts": {
+          "identity.name": "逸尘",
+          "identity.location": "成都",
+          "identity.nameEn": "Eldrin",
+          "identity.slogan": "把现实推进一寸，进入梦境。",
+          "identity.role": "摄影师 / 摄像师 / 航拍创作者",
+          "identity.status": "接受商业影像合作",
+          "identity.intro": "本人为系统化专业培训出身的全职摄影摄像创作者，具备成熟的商业视觉审美与全流程影像制作能力，精通前期策划、实景拍摄、灯光布控、航拍运镜、后期精修剪辑全链路工作，拥有全套个人专业拍摄设备，可独立完成各类商业影像项目，无需团队配套即可高效出片。",
+          "identity.approach": "擅长结合地面精拍与高空航拍组合运镜，实现远景全景造势、中景叙事铺垫、近景细节刻画的多层次镜头搭配。成片适配企业商用、品牌宣传、展会投放与新媒体传播。",
+          "identity.language": "汉语",
+          "identity.email": "yjb173557244268@163.com",
+          "identity.phone": "",
+          "identity.wechat": "",
+          "identity.xiaohongshu": "",
+          "identity.website": "",
+          "identity.instagram": "",
+          "identity.statement": "镜头不只是看见，而是决定观众相信什么。",
+          "stats.years": "2",
+          "stats.projects": "10+",
+          "work.0.title": "视频作品",
+          "work.0.desc": "部分展示内容",
+          "work.0.category": "",
+          "work.0.year": "",
+          "work.1.title": "商业产品",
+          "work.1.desc": "均为自行补光拍摄部分为直出效果图",
+          "work.1.category": "品牌",
+          "work.1.year": "",
+          "work.2.title": "无人机",
+          "work.2.desc": "所有素材均自行携带个人无人机拍摄AIR3s",
+          "work.2.category": "航拍",
+          "work.2.year": "",
+          "work.3.title": "人像拍摄作品",
+          "work.3.desc": "作品均为自行寻找参考方案制定拍摄后期制作",
+          "work.3.category": "人像",
+          "work.3.year": ""
+        },
+        "images": {},
+        "cloudLinks": {
+          "0": "https://pan.baidu.com/s/1vKNnY6qS5_W2njS5-VEtKw",
+          "1": "https://pan.baidu.com/s/1dq0tTMCUK8GLKz6wVB0B-w",
+          "2": "https://pan.baidu.com/s/1uBIWLT5m6YkpcZVvvUKphA",
+          "3": "https://pan.baidu.com/s/1y4qsvrSub9FPOje8IEDABg"
+        },
+        "cloudCodes": {
+          "0": "v77u",
+          "1": "puv1",
+          "2": "snt7",
+          "3": "ubb2"
+        },
+        "theme": { "accent": "#deff61", "grain": 12 },
+        "filters": {
+          "0": "commercial",
+          "1": "commercial",
+          "2": "aerial",
+          "3": "portrait"
+        }
+      };
+      try {
+        if (localStorage.getItem(seedKey) !== "1") {
+          localStorage.setItem(storageKey, JSON.stringify(seed));
+          localStorage.setItem(seedKey, "1");
+        }
+      } catch {}
+    })();
+  </script>
+  <script>
+    (() => {
       const isPublished = document.documentElement.dataset.published === "true";
       const STORAGE_KEY = "dreamfolio-studio-v1";
       const DB_NAME = "dreamfolio-assets";
